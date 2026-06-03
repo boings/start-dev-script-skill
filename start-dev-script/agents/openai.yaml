@@ -1,0 +1,7 @@
+interface:
+  display_name: "Start Dev Script"
+  short_description: "Add a project-root dev startup script"
+  default_prompt: "Use $start-dev-script to make this project easy to launch locally."
+
+policy:
+  allow_implicit_invocation: true
